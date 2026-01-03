@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rhyss\\source\\repos\\CW2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FBF8B011-B370-49A7-A818-E0DF00E6BB53}|cw2\\cw2.csproj|c:\\users\\rhyss\\source\\repos\\cw2\\cw2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBF8B011-B370-49A7-A818-E0DF00E6BB53}|cw2\\cw2.csproj|solutionrelative:cw2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rhyss\\source\\repos\\CW2\\cw2\\Program.cs",
+              "RelativeDocumentMoniker": "cw2\\Program.cs",
+              "ToolTip": "C:\\Users\\rhyss\\source\\repos\\CW2\\cw2\\Program.cs",
+              "RelativeToolTip": "cw2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T19:18:13.781Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
